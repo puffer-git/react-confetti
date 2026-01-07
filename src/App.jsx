@@ -1,6 +1,5 @@
 import React, { useRef, useState } from 'react'
 import Confetti from 'js-confetti'
-import './style.css'
 
 const confetti = new Confetti()
 
