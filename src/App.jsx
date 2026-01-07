@@ -1,22 +1,19 @@
-import React, { useRef, useState } from 'react'
-import Confetti from 'js-confetti'
-
-const confetti = new Confetti()
+import React, { useRef, useState } from 'react';
+import ConfettiButton from './components/ConfettiButton/ConfettiButton';
 
 const App = () => {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   const handleClick = () => {
-    confetti.addConfetti()
     setCount(c => c + 1)
-  }
-  
+  };
+
   return (
-    <button className="btn" onClick={handleClick}>
+    <ConfettiButton onClick={handleClick}>
       <span role="img" aria-label="react-emoji">⚛️</span> {count}
-    </button>
-  )
+    </ConfettiButton>
+  );
 }
 
 
-export default App
+export default App;
