@@ -2,6 +2,8 @@
 
 A beautiful, customizable React button component with confetti effects! Built with TypeScript, featuring a global confetti instance and MUI-like styling options.
 
+![UI Screenshot](https://arweave.net/xrgZQ_u3VzKjZC4hQkZ2ASO6fhWoPNxII1gZK7QOfAA)
+
 ## ✨ Features
 
 - 🎊 **Global Confetti Instance** - Single canvas instance initialized once for optimal performance
